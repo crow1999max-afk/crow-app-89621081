@@ -1,2 +1,4 @@
-# crow-app-89621081
-CrowCalculator — built by الغراب
+# CrowCalculator
+
+Built by الغراب (The Crow) for آرام أويال.
+Feature: حاسبة أندرويد أنيقة بتصميم عصري داكن تدعم العمليات الأساسية (جمع طرح ضرب قسمة) والنسب المئوية والجذور والأقواس، مع شاشة عرض كبيرة وأزرار مرتبة. مبنية بـ Jetpack Compose و Material 3.
